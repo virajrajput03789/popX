@@ -1,0 +1,32 @@
+.landing-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px var(--padding-side);
+  background-color: var(--white);
+}
+
+.content-box {
+  width: 100%;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 18px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&display=swap');
+
+:root {
+  --primary-purple: #6C25FF;
+  --secondary-purple: #6C25FF4D; /* ~30% alpha */
+  --text-dark: #1D2226;
+  --text-primary: #1D2226;
+  --text-secondary: #919191;
+  --input-border: #CBCBCB;
+  --bg-light: #F7F8F9;
+  --white: #FFFFFF;
+  --font-main: 'Rubik', sans-serif;
+  
+  /* Spacing and layout */
+  --mobile-width: 375px;
+  --padding-side: 20px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: #F0F2F5; /* Background for desktop frame */
+  color: var(--text-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-purple);
+  border-radius: 10px;
+}
